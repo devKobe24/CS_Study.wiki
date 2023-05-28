@@ -1,0 +1,1 @@
+- [🔥1Week CS-Study🧑🏻‍💻👨🏻‍💻](https://github.com/devKobe24/CS_Study/wiki/%F0%9F%94%A51Week-CS-Study%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB)
